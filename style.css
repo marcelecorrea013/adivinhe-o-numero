@@ -1,0 +1,86 @@
+/* --- Estilo Global e Fundo --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Fundo cinza claro suave */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+/* --- Estilo do Cartão Principal (Container) --- */
+.content {
+    background: #ffffff; /* Fundo branco para o cartão */
+    padding: 40px;
+    border-radius: 12px; /* Cantos arredondados */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Sombra suave e elegante */
+    text-align: center;
+    width: 100%;
+    max-width: 400px; /* Limita a largura em telas grandes */
+}
+
+h1 {
+    color: #2c3e50; /* Azul marinho escuro para o título */
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+}
+
+.subtitle {
+    color: #7f8c8d; /* Cinza suave para o subtítulo */
+    margin-bottom: 20px;
+}
+
+/* --- Estilo do Input e Botão --- */
+input[type="number"] {
+    width: calc(100% - 24px); /* Ocupa quase toda a largura com padding */
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 2px solid #ecf0f1; /* Borda clara */
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease; /* Transição suave ao focar */
+}
+
+input[type="number"]:focus {
+    outline: none;
+    border-color: #3498db; /* Borda azul ao focar */
+}
+
+button#submitGuess {
+    width: 100%;
+    padding: 12px;
+    background-color: #3498db; /* Azul ciano atraente */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+button#submitGuess:hover {
+    background-color: #2980b9; /* Azul um pouco mais escuro ao passar o mouse */
+}
+
+button#submitGuess:active {
+    transform: scale(0.98); /* Efeito de 'clique' */
+}
+
+button#submitGuess:disabled {
+    background-color: #95a5a6; /* Cor quando desativado (após ganhar) */
+    cursor: not-allowed;
+}
+
+
+/* --- Estilo da Mensagem de Feedback (Adicionada pelo JS) --- */
+.game-message {
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: #ecf0f1; /* Fundo para a mensagem */
+    font-weight: bold;
+    /* As cores do texto (verde/vermelho/azul) são definidas no JavaScript */
+}
